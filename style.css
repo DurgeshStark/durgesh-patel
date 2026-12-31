@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Yatra+One&display=swap');
+
+:root {
+  --ink: #332018;
+  --muted: #806b5e;
+  --saffron: #a9471e;
+  --saffron-dark: #6b2d13;
+  --cream: #fffaf2;
+  --line: #efdfcb;
+  --green: #32834d;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  color: var(--ink);
+  background: #fbf5eb;
+  font-family: "Hind", "Noto Sans Devanagari", sans-serif;
+}
+.hero {
+  min-height: 245px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  color: #fff9ed;
+  padding: 42px 20px 55px;
+  background:
+    linear-gradient(110deg, rgba(66,25,10,.92), rgba(145,58,20,.82)),
+    url("images/temple-banner.svg") center/cover;
+}
+.hero-inner { max-width: 760px; }
+.eyebrow {
+  margin: 0 0 8px;
+  color: #ffd7a1;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+h1 {
+  margin: 0;
+  font-family: "Yatra One", "Hind", sans-serif;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  font-weight: 400;
+}
+.subtitle { margin: 12px 0 0; color: #ffead4; font-size: 1.05rem; }
+.container { width: min(1050px, calc(100% - 32px)); margin: -28px auto 48px; position: relative; }
+.progress-card {
+  padding: 24px 26px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: #fffdf9;
+  box-shadow: 0 12px 35px rgba(78, 39, 15, .09);
+}
+.progress-top, .progress-bottom, .list-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.section-kicker { margin: 0 0 3px; color: var(--saffron); font-size: .82rem; font-weight: 700; letter-spacing: .5px; }
+h2 { margin: 0; font-size: 1.35rem; }
+.count { color: var(--saffron); font-size: 2.1rem; line-height: 1; font-weight: 700; }
+.count small { color: var(--muted); font-size: 1rem; font-weight: 500; }
+.progress-track { height: 10px; margin: 20px 0 10px; overflow: hidden; border-radius: 99px; background: #f0e6d9; }
+.progress-fill { width: 0; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #b65a24, #e3a34d); transition: width .25s ease; }
+.progress-bottom { color: var(--muted); font-size: .9rem; }
+.list-heading { margin: 34px 2px 16px; }
+.reset-button {
+  border: 1px solid #dfc7b2; border-radius: 9px; padding: 9px 15px;
+  color: var(--saffron-dark); background: transparent; font: inherit; cursor: pointer;
+}
+.reset-button:hover { background: #f7eadc; }
+.temple-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.temple-card {
+  display: flex; align-items: center; gap: 14px; min-height: 112px;
+  padding: 16px; border: 1px solid var(--line); border-radius: 14px;
+  background: #fffdf9; transition: border-color .2s, transform .2s, background .2s;
+}
+.temple-card:hover { transform: translateY(-2px); border-color: #d6ad86; }
+.temple-card.completed { border-color: #b8d8bf; background: #f6fbf5; }
+.temple-number {
+  flex: 0 0 42px; height: 42px; display: grid; place-items: center;
+  border-radius: 12px; color: var(--saffron); background: #f8ead9; font-weight: 700;
+}
+.completed .temple-number { color: #fff; background: var(--green); }
+.temple-info { min-width: 0; flex: 1; }
+.temple-name { margin: 0; font-size: 1.05rem; font-weight: 700; }
+.temple-place { margin: 3px 0 0; color: var(--muted); font-size: .88rem; }
+.check-wrap { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: .8rem; cursor: pointer; white-space: nowrap; }
+.check-wrap input { width: 19px; height: 19px; accent-color: var(--green); cursor: pointer; }
+.note { margin: 20px 2px 0; color: var(--muted); font-size: .88rem; text-align: center; }
+footer { padding: 22px; color: #ffe9d0; background: var(--saffron-dark); text-align: center; }
+footer p { margin: 0; font-family: "Yatra One", serif; font-size: 1.2rem; }
+footer span { margin-left: 7px; color: #ffc36d; }
+@media (max-width: 650px) {
+  .hero { min-height: 215px; }
+  .container { width: min(100% - 22px, 520px); }
+  .progress-card { padding: 19px; }
+  .temple-grid { grid-template-columns: 1fr; gap: 10px; }
+  .temple-card { min-height: 96px; }
+  .check-wrap span { display: none; }
+}

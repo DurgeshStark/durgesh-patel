@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6b2d13">
+  <title>12 ज्योतिर्लिंग दर्शन चेकलिस्ट</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">ॐ नमः शिवाय</p>
+      <h1>12 ज्योतिर्लिंग दर्शन</h1>
+      <p class="subtitle">दुर्गेश की पवित्र 12 ज्योतिर्लिंगों की यात्रा</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="progress-card" aria-label="दर्शन प्रगति">
+      <div class="progress-top">
+        <div>
+          <p class="section-kicker">आपकी आध्यात्मिक यात्रा</p>
+          <h2>दर्शन प्रगति</h2>
+        </div>
+        <div class="count"><span id="completedCount">4</span><small>/ 12</small></div>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      <div class="progress-bottom">
+        <span id="progressPercent">33% पूर्ण</span>
+        <span id="remainingCount">8 दर्शन बाकी</span>
+      </div>
+    </section>
+
+    <div class="list-heading">
+      <div>
+        <p class="section-kicker">पवित्र स्थल</p>
+        <h2>दर्शन चेकलिस्ट</h2>
+      </div>
+      <button id="resetButton" class="reset-button" type="button">रीसेट करें</button>
+    </div>
+
+    <section class="temple-grid" id="templeList" aria-label="12 ज्योतिर्लिंगों की सूची"></section>
+    <p class="note">आपकी चेकलिस्ट इसी ब्राउज़र में अपने-आप सेव होती है।</p>
+  </main>
+
+  <footer>
+    <p>हर हर महादेव <span aria-hidden="true">ॐ</span></p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
